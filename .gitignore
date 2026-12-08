@@ -1,0 +1,53 @@
+# ==============================
+# Java / Spring Boot
+# ==============================
+
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# ==============================
+# IDE Files
+# ==============================
+
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+.vscode/
+
+# ==============================
+# Node.js / React
+# ==============================
+
+node_modules/
+dist/
+.vite/
+
+# ==============================
+# Operating System
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary Files
+# ==============================
+
+*.tmp
+*.bak
